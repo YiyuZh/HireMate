@@ -1,0 +1,29 @@
+name: Gateway QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Compose
+        run: docker compose config --quiet
+      - name: Validate Caddyfile
+        run: |
+          docker run --rm \
+            -e CADDY_ACME_EMAIL=ci@example.invalid \
+            -e PRIMARY_DOMAIN=zenithy.example.invalid \
+            -e HIREMATE_DOMAIN=hiremate.example.invalid \
+            -e INTERVIEW_DOMAIN=interview.example.invalid \
+            -e ADMIN_DOMAIN=admin.example.invalid \
+            -e PORTAL_GATEWAY_TOKEN=ci-only-gateway-token-000000000000 \
+            -v "$PWD/Caddyfile:/etc/caddy/Caddyfile:ro" \
+            caddy:2 caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
