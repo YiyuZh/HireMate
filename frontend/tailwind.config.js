@@ -4,33 +4,52 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#002046",
-        "primary-container": "#1b365d",
-        surface: "#f6fafe",
-        "surface-container": "#eaeef2",
-        "surface-container-low": "#f0f4f8",
-        "surface-container-lowest": "#ffffff",
-        "surface-container-high": "#e4e9ed",
-        "surface-container-highest": "#dfe3e7",
-        "on-surface": "#171c1f",
-        "on-surface-variant": "#54647a",
-        "outline-variant": "#c4c6cf",
-        tertiary: "#002336",
-        "tertiary-container": "#003a55",
-        "tertiary-fixed": "#c9e6ff",
-        error: "#ba1a1a",
-        "error-container": "#ffdad6",
-        success: "#047857",
-        warning: "#b45309"
+        canvas: "#F7F8F6",
+        rail: "#EEF0EC",
+        paper: "#FFFFFF",
+        "paper-subtle": "#F3F5F2",
+        line: "#E2E5DF",
+        "line-strong": "#CDD3CA",
+        ink: "#161B18",
+        "ink-secondary": "#45504A",
+        "ink-muted": "#5E6A63",
+        brand: "#0F5A4A",
+        "brand-hover": "#0B4639",
+        "brand-soft": "#E6F2EE",
+        "brand-border": "#B8D9CE",
+        "pass-ink": "#0D6846",
+        "pass-bg": "#E5F5EE",
+        "pass-border": "#B7E2CE",
+        "review-ink": "#8A4F06",
+        "review-bg": "#FEF3DF",
+        "review-border": "#F0D098",
+        "reject-ink": "#A12525",
+        "reject-bg": "#FDECEC",
+        "reject-border": "#F2BDBD",
+        "info-ink": "#23496D",
+        "info-bg": "#EAF2FA",
+        "info-border": "#C2D8EE",
       },
       fontFamily: {
-        headline: ["Manrope", "sans-serif"],
-        body: ["Inter", "sans-serif"]
+        sans: [
+          '"Source Sans 3"',
+          '"PingFang SC"',
+          '"Hiragino Sans GB"',
+          '"Microsoft YaHei UI"',
+          '"Noto Sans SC"',
+          "-apple-system",
+          "BlinkMacSystemFont",
+          '"Segoe UI"',
+          "sans-serif",
+        ],
+        mono: ['"JetBrains Mono"', "ui-monospace", "SFMono-Regular", "Menlo", "Consolas", "monospace"],
       },
-      boxShadow: {
-        ambient: "0 4px 40px rgba(23, 28, 31, 0.06)"
-      }
-    }
+      borderRadius: {
+        sm: "6px",
+        md: "8px",
+        lg: "12px",
+      },
+    },
   },
-  plugins: []
+  plugins: [],
 };

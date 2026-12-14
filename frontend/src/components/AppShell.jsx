@@ -1,96 +1,168 @@
-import { Link, NavLink, useNavigate } from "react-router-dom";
-import { useQueryClient } from "@tanstack/react-query";
-
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import {
+  BriefcaseBusiness,
+  ClipboardCheck,
+  FileUp,
+  LogOut,
+  SlidersHorizontal,
+} from "lucide-react";
+import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { api } from "../lib/api";
 
-const navItems = [
-  { to: "/jobs", label: "岗位配置" },
-  { to: "/batch-screening", label: "批量初筛" },
-  { to: "/workbench", label: "候选人工作台" },
-  { to: "/admin/system-health", label: "系统健康" }
+const NAV_ITEMS = [
+  { to: "/", label: "初筛工作台", shortLabel: "工作台", icon: ClipboardCheck, end: true },
+  { to: "/jobs", label: "岗位与规则", shortLabel: "岗位", icon: BriefcaseBusiness },
+  { to: "/import", label: "简历导入", shortLabel: "导入", icon: FileUp },
+  { to: "/settings", label: "系统与 AI", shortLabel: "系统", icon: SlidersHorizontal },
 ];
 
-export default function AppShell({ title, subtitle, user, children, eyebrow = "HireMate" }) {
+export default function AppShell() {
   const navigate = useNavigate();
   const queryClient = useQueryClient();
 
-  async function handleLogout() {
-    try {
-      await api.post("/api/auth/logout", {});
-    } finally {
+  const { data: meData } = useQuery({
+    queryKey: ["auth", "me"],
+    queryFn: api.me,
+    staleTime: 60_000,
+    retry: false,
+  });
+
+  const logoutMutation = useMutation({
+    mutationFn: api.logout,
+    onSettled: () => {
       queryClient.clear();
       navigate("/login", { replace: true });
-    }
-  }
+    },
+  });
+
+  const user = meData?.user;
+  const isDemo = user?.role === "demo";
 
   return (
-    <div className="min-h-screen bg-surface text-on-surface">
-      <aside className="fixed left-0 top-0 flex h-screen w-72 flex-col bg-surface-container-low px-5 py-6">
-        <div className="space-y-2">
-          <Link to="/jobs" className="block font-headline text-3xl font-extrabold tracking-tight text-primary">
-            HireMate
-          </Link>
-          <div className="rounded-2xl bg-surface-container-lowest p-4 shadow-ambient">
-            <div className="text-xs uppercase tracking-[0.08em] text-on-surface-variant">当前用户</div>
-            <div className="mt-2 font-semibold">{user?.name || user?.email}</div>
-            <div className="mt-1 text-sm text-on-surface-variant">{user?.email}</div>
-            <div className="mt-3 inline-flex rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-              {user?.is_admin ? "管理员" : "招聘成员"}
+    <div className="min-h-screen bg-canvas text-ink lg:grid lg:grid-cols-[216px_minmax(0,1fr)]">
+      {/* Desktop Full-Height Navigation Rail */}
+      <aside className="hidden lg:block border-r border-line bg-rail">
+        <div className="sticky top-0 h-screen flex flex-col justify-between px-3 py-4">
+          <div className="space-y-6">
+            <div className="flex items-center gap-2.5 px-2.5">
+              <span
+                className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-brand text-[13px] font-semibold tracking-tight text-white"
+                aria-hidden="true"
+              >
+                HM
+              </span>
+              <div className="min-w-0">
+                <div className="text-[15px] font-semibold leading-tight tracking-[-0.01em] text-ink">
+                  HireMate
+                </div>
+                <div className="text-[11.5px] text-ink-muted leading-tight">规则驱动招聘初筛</div>
+              </div>
             </div>
+
+            <nav aria-label="主导航" className="space-y-1">
+              {NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
+                <NavLink
+                  key={to}
+                  to={to}
+                  end={end}
+                  className={({ isActive }) =>
+                    `flex items-center gap-2.5 rounded-md px-2.5 py-2 text-[13.5px] font-medium transition-colors duration-150 ${
+                      isActive
+                        ? "bg-brand-soft text-brand border border-brand-border"
+                        : "text-ink-secondary border border-transparent hover:bg-paper-subtle hover:text-ink"
+                    }`
+                  }
+                >
+                  <Icon className="h-4 w-4 shrink-0" strokeWidth={1.5} />
+                  <span>{label}</span>
+                </NavLink>
+              ))}
+            </nav>
+          </div>
+
+          <div className="border-t border-line pt-3 px-2">
+            {user && (
+              <div className="flex items-center justify-between gap-2">
+                <div className="min-w-0">
+                  <div className="truncate text-[13px] font-medium text-ink">
+                    {user.display_name || user.username}
+                  </div>
+                  <div className="truncate text-[11.5px] text-ink-muted">
+                    {isDemo ? "演示工作空间（样例）" : `@${user.username}`}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => logoutMutation.mutate()}
+                  disabled={logoutMutation.isPending}
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-md text-ink-secondary hover:bg-paper hover:text-ink transition-colors"
+                  title="退出登录"
+                  aria-label="退出登录"
+                >
+                  <LogOut className="h-4 w-4" strokeWidth={1.5} />
+                </button>
+              </div>
+            )}
           </div>
         </div>
+      </aside>
 
-        <Link
-          to="/jobs"
-          className="mt-5 rounded-xl bg-primary px-4 py-3 text-center text-sm font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:bg-primary-container"
-        >
-          返回岗位库
-        </Link>
-
-        <nav className="mt-8 flex flex-1 flex-col gap-2">
-          {navItems.map((item) => (
+      {/* Mobile & Tablet Top Bar */}
+      <div className="lg:hidden sticky top-0 z-30 border-b border-line bg-rail/95 backdrop-blur-sm">
+        <div className="flex items-center justify-between gap-2 px-3.5 py-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <span
+              className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded bg-brand text-[12px] font-semibold text-white"
+              aria-hidden="true"
+            >
+              HM
+            </span>
+            <span className="text-[14.5px] font-semibold tracking-[-0.01em] text-ink">
+              HireMate
+            </span>
+            {isDemo && (
+              <span className="rounded border border-line-strong bg-paper px-1.5 py-0.5 text-[11px] text-ink-secondary whitespace-nowrap">
+                演示工作空间
+              </span>
+            )}
+          </div>
+          {user && (
+            <button
+              type="button"
+              onClick={() => logoutMutation.mutate()}
+              className="inline-flex shrink-0 items-center gap-1 rounded-md px-2 py-1 text-[12px] text-ink-secondary hover:bg-paper"
+            >
+              <LogOut className="h-3.5 w-3.5" strokeWidth={1.5} />
+              <span>退出</span>
+            </button>
+          )}
+        </div>
+        <nav aria-label="移动端主导航" className="grid grid-cols-4 gap-1 px-2.5 pb-2">
+          {NAV_ITEMS.map(({ to, label, shortLabel, icon: Icon, end }) => (
             <NavLink
-              key={item.to}
-              to={item.to}
+              key={to}
+              to={to}
+              end={end}
               className={({ isActive }) =>
-                `rounded-xl px-4 py-3 text-sm font-medium transition ${
+                `inline-flex items-center justify-center gap-1 rounded-md px-1.5 py-1.5 text-[12px] font-medium transition-colors ${
                   isActive
-                    ? "bg-surface-container-lowest text-primary shadow-ambient"
-                    : "text-on-surface-variant hover:bg-surface-container-high hover:text-primary"
+                    ? "bg-brand-soft text-brand border border-brand-border"
+                    : "text-ink-secondary border border-transparent hover:bg-paper"
                 }`
               }
             >
-              {item.label}
+              <Icon className="h-3.5 w-3.5 shrink-0" strokeWidth={1.5} />
+              <span className="sm:hidden">{shortLabel}</span>
+              <span className="hidden sm:inline">{label}</span>
             </NavLink>
           ))}
         </nav>
-
-        <button
-          onClick={handleLogout}
-          className="rounded-xl border border-outline-variant/30 bg-surface-container-lowest px-4 py-3 text-sm font-medium text-on-surface transition hover:border-primary/20 hover:text-primary"
-        >
-          退出登录
-        </button>
-      </aside>
-
-      <div className="ml-72 min-h-screen">
-        <header className="sticky top-0 z-20 border-b border-outline-variant/10 bg-surface/80 px-8 py-5 backdrop-blur-md">
-          <div className="flex items-center justify-between gap-6">
-            <div>
-              <div className="text-xs uppercase tracking-[0.12em] text-on-surface-variant">{eyebrow}</div>
-              <h1 className="mt-2 font-headline text-3xl font-extrabold tracking-tight">{title}</h1>
-              {subtitle ? <p className="mt-2 max-w-3xl text-sm text-on-surface-variant">{subtitle}</p> : null}
-            </div>
-            <div className="flex items-center gap-3">
-              <div className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
-                主链路已连接
-              </div>
-            </div>
-          </div>
-        </header>
-
-        <main className="p-8">{children}</main>
       </div>
+
+      {/* Main Content Workspace */}
+      <main className="min-w-0">
+        <Outlet />
+      </main>
     </div>
   );
 }

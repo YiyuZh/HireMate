@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T02:20:00Z",
+  "title": "Design System: HireMate",
+  "extensions": {
+    "colorMeta": {
+      "brand": {
+        "role": "primary",
+        "displayName": "Deep Forest Teal",
+        "canonical": "oklch(42.0% 0.0743 174.2)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0409 174.2)",
+          "oklch(26.0% 0.0774 174.2)",
+          "oklch(38.0% 0.0862 174.2)",
+          "oklch(50.0% 0.0892 174.2)",
+          "oklch(63.0% 0.0857 174.2)",
+          "oklch(76.0% 0.0754 174.2)",
+          "oklch(87.0% 0.0613 174.2)",
+          "oklch(96.0% 0.0260 174.2)"
+        ]
+      },
+      "brand-hover": {
+        "role": "primary",
+        "displayName": "Deep Pine",
+        "canonical": "oklch(35.4% 0.0621 173.9)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0342 173.9)",
+          "oklch(26.0% 0.0647 173.9)",
+          "oklch(38.0% 0.0721 173.9)",
+          "oklch(50.0% 0.0745 173.9)",
+          "oklch(63.0% 0.0716 173.9)",
+          "oklch(76.0% 0.0630 173.9)",
+          "oklch(87.0% 0.0513 173.9)",
+          "oklch(96.0% 0.0217 173.9)"
+        ]
+      },
+      "brand-soft": {
+        "role": "primary",
+        "displayName": "Pale Sage Wash",
+        "canonical": "oklch(95.1% 0.0138 174.2)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0076 174.2)",
+          "oklch(26.0% 0.0143 174.2)",
+          "oklch(38.0% 0.0160 174.2)",
+          "oklch(50.0% 0.0165 174.2)",
+          "oklch(63.0% 0.0159 174.2)",
+          "oklch(76.0% 0.0140 174.2)",
+          "oklch(87.0% 0.0114 174.2)",
+          "oklch(96.0% 0.0048 174.2)"
+        ]
+      },
+      "brand-border": {
+        "role": "primary",
+        "displayName": "Soft Teal Hairline",
+        "canonical": "oklch(85.8% 0.0381 173.2)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0209 173.2)",
+          "oklch(26.0% 0.0397 173.2)",
+          "oklch(38.0% 0.0442 173.2)",
+          "oklch(50.0% 0.0457 173.2)",
+          "oklch(63.0% 0.0439 173.2)",
+          "oklch(76.0% 0.0386 173.2)",
+          "oklch(87.0% 0.0314 173.2)",
+          "oklch(96.0% 0.0133 173.2)"
+        ]
+      },
+      "selection": {
+        "role": "primary",
+        "displayName": "Mint Selection Wash",
+        "canonical": "oklch(92.2% 0.0251 174.7)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0138 174.7)",
+          "oklch(26.0% 0.0261 174.7)",
+          "oklch(38.0% 0.0291 174.7)",
+          "oklch(50.0% 0.0301 174.7)",
+          "oklch(63.0% 0.0289 174.7)",
+          "oklch(76.0% 0.0254 174.7)",
+          "oklch(87.0% 0.0207 174.7)",
+          "oklch(96.0% 0.0088 174.7)"
+        ]
+      },
+      "pass-ink": {
+        "role": "secondary",
+        "displayName": "Spruce Pass Ink",
+        "canonical": "oklch(45.9% 0.0971 161.4)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0534 161.4)",
+          "oklch(26.0% 0.1012 161.4)",
+          "oklch(38.0% 0.1127 161.4)",
+          "oklch(50.0% 0.1166 161.4)",
+          "oklch(63.0% 0.1120 161.4)",
+          "oklch(76.0% 0.0985 161.4)",
+          "oklch(87.0% 0.0802 161.4)",
+          "oklch(96.0% 0.0300 161.4)"
+        ]
+      },
+      "pass-bg": {
+        "role": "secondary",
+        "displayName": "Mint Pass Wash",
+        "canonical": "oklch(95.6% 0.0192 167.9)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0106 167.9)",
+          "oklch(26.0% 0.0200 167.9)",
+          "oklch(38.0% 0.0223 167.9)",
+          "oklch(50.0% 0.0231 167.9)",
+          "oklch(63.0% 0.0222 167.9)",
+          "oklch(76.0% 0.0195 167.9)",
+          "oklch(87.0% 0.0159 167.9)",
+          "oklch(96.0% 0.0067 167.9)"
+        ]
+      },
+      "pass-border": {
+        "role": "secondary",
+        "displayName": "Mint Pass Hairline",
+        "canonical": "oklch(87.7% 0.0526 165.2)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0289 165.2)",
+          "oklch(26.0% 0.0548 165.2)",
+          "oklch(38.0% 0.0610 165.2)",
+          "oklch(50.0% 0.0631 165.2)",
+          "oklch(63.0% 0.0606 165.2)",
+          "oklch(76.0% 0.0533 165.2)",
+          "oklch(87.0% 0.0434 165.2)",
+          "oklch(96.0% 0.0184 165.2)"
+        ]
+      },
+      "review-ink": {
+        "role": "secondary",
+        "displayName": "Ochre Review Ink",
+        "canonical": "oklch(48.7% 0.1090 62.4)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0600 62.4)",
+          "oklch(26.0% 0.1136 62.4)",
+          "oklch(38.0% 0.1265 62.4)",
+          "oklch(50.0% 0.1309 62.4)",
+          "oklch(63.0% 0.1258 62.4)",
+          "oklch(76.0% 0.1106 62.4)",
+          "oklch(87.0% 0.0900 62.4)",
+          "oklch(96.0% 0.0300 62.4)"
+        ]
+      },
+      "review-bg": {
+        "role": "secondary",
+        "displayName": "Warm Amber Wash",
+        "canonical": "oklch(96.7% 0.0288 82.6)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0159 82.6)",
+          "oklch(26.0% 0.0300 82.6)",
+          "oklch(38.0% 0.0335 82.6)",
+          "oklch(50.0% 0.0346 82.6)",
+          "oklch(63.0% 0.0333 82.6)",
+          "oklch(76.0% 0.0293 82.6)",
+          "oklch(87.0% 0.0238 82.6)",
+          "oklch(96.0% 0.0101 82.6)"
+        ]
+      },
+      "review-border": {
+        "role": "secondary",
+        "displayName": "Ochre Review Hairline",
+        "canonical": "oklch(87.2% 0.0805 81.3)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0443 81.3)",
+          "oklch(26.0% 0.0839 81.3)",
+          "oklch(38.0% 0.0934 81.3)",
+          "oklch(50.0% 0.0967 81.3)",
+          "oklch(63.0% 0.0929 81.3)",
+          "oklch(76.0% 0.0817 81.3)",
+          "oklch(87.0% 0.0665 81.3)",
+          "oklch(96.0% 0.0282 81.3)"
+        ]
+      },
+      "reject-ink": {
+        "role": "secondary",
+        "displayName": "Crimson Reject Ink",
+        "canonical": "oklch(46.8% 0.1605 26.0)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0883 26.0)",
+          "oklch(26.0% 0.1672 26.0)",
+          "oklch(38.0% 0.1862 26.0)",
+          "oklch(50.0% 0.1926 26.0)",
+          "oklch(63.0% 0.1851 26.0)",
+          "oklch(76.0% 0.1628 26.0)",
+          "oklch(87.0% 0.1324 26.0)",
+          "oklch(96.0% 0.0300 26.0)"
+        ]
+      },
+      "reject-bg": {
+        "role": "secondary",
+        "displayName": "Rose Reject Wash",
+        "canonical": "oklch(95.7% 0.0185 17.5)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0102 17.5)",
+          "oklch(26.0% 0.0193 17.5)",
+          "oklch(38.0% 0.0214 17.5)",
+          "oklch(50.0% 0.0222 17.5)",
+          "oklch(63.0% 0.0213 17.5)",
+          "oklch(76.0% 0.0188 17.5)",
+          "oklch(87.0% 0.0153 17.5)",
+          "oklch(96.0% 0.0065 17.5)"
+        ]
+      },
+      "reject-border": {
+        "role": "secondary",
+        "displayName": "Rose Reject Hairline",
+        "canonical": "oklch(84.6% 0.0612 18.4)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0337 18.4)",
+          "oklch(26.0% 0.0638 18.4)",
+          "oklch(38.0% 0.0710 18.4)",
+          "oklch(50.0% 0.0735 18.4)",
+          "oklch(63.0% 0.0706 18.4)",
+          "oklch(76.0% 0.0621 18.4)",
+          "oklch(87.0% 0.0505 18.4)",
+          "oklch(96.0% 0.0214 18.4)"
+        ]
+      },
+      "info-ink": {
+        "role": "secondary",
+        "displayName": "Slate Navy Info Ink",
+        "canonical": "oklch(39.5% 0.0751 249.1)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0413 249.1)",
+          "oklch(26.0% 0.0783 249.1)",
+          "oklch(38.0% 0.0872 249.1)",
+          "oklch(50.0% 0.0902 249.1)",
+          "oklch(63.0% 0.0867 249.1)",
+          "oklch(76.0% 0.0762 249.1)",
+          "oklch(87.0% 0.0620 249.1)",
+          "oklch(96.0% 0.0263 249.1)"
+        ]
+      },
+      "info-bg": {
+        "role": "secondary",
+        "displayName": "Ice Slate Wash",
+        "canonical": "oklch(95.7% 0.0137 248.0)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0076 248.0)",
+          "oklch(26.0% 0.0143 248.0)",
+          "oklch(38.0% 0.0159 248.0)",
+          "oklch(50.0% 0.0165 248.0)",
+          "oklch(63.0% 0.0159 248.0)",
+          "oklch(76.0% 0.0139 248.0)",
+          "oklch(87.0% 0.0113 248.0)",
+          "oklch(96.0% 0.0048 248.0)"
+        ]
+      },
+      "info-border": {
+        "role": "secondary",
+        "displayName": "Ice Slate Hairline",
+        "canonical": "oklch(87.3% 0.0386 248.3)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0212 248.3)",
+          "oklch(26.0% 0.0402 248.3)",
+          "oklch(38.0% 0.0448 248.3)",
+          "oklch(50.0% 0.0464 248.3)",
+          "oklch(63.0% 0.0445 248.3)",
+          "oklch(76.0% 0.0392 248.3)",
+          "oklch(87.0% 0.0319 248.3)",
+          "oklch(96.0% 0.0135 248.3)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Mineral Alabaster",
+        "canonical": "oklch(97.8% 0.0028 128.5)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0028 128.5)",
+          "oklch(26.0% 0.0028 128.5)",
+          "oklch(38.0% 0.0028 128.5)",
+          "oklch(50.0% 0.0028 128.5)",
+          "oklch(63.0% 0.0028 128.5)",
+          "oklch(76.0% 0.0028 128.5)",
+          "oklch(87.0% 0.0028 128.5)",
+          "oklch(96.0% 0.0028 128.5)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Slate Mist",
+        "canonical": "oklch(95.2% 0.0057 128.5)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0031 128.5)",
+          "oklch(26.0% 0.0059 128.5)",
+          "oklch(38.0% 0.0066 128.5)",
+          "oklch(50.0% 0.0069 128.5)",
+          "oklch(63.0% 0.0066 128.5)",
+          "oklch(76.0% 0.0058 128.5)",
+          "oklch(87.0% 0.0047 128.5)",
+          "oklch(96.0% 0.0020 128.5)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Pure White Sheet",
+        "canonical": "oklch(100.0% 0.0000 0)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0000 0)",
+          "oklch(26.0% 0.0000 0)",
+          "oklch(38.0% 0.0000 0)",
+          "oklch(50.0% 0.0000 0)",
+          "oklch(63.0% 0.0000 0)",
+          "oklch(76.0% 0.0000 0)",
+          "oklch(87.0% 0.0000 0)",
+          "oklch(96.0% 0.0000 0)"
+        ]
+      },
+      "paper-subtle": {
+        "role": "neutral",
+        "displayName": "Soft Alabaster",
+        "canonical": "oklch(96.8% 0.0045 134.8)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0025 134.8)",
+          "oklch(26.0% 0.0047 134.8)",
+          "oklch(38.0% 0.0052 134.8)",
+          "oklch(50.0% 0.0054 134.8)",
+          "oklch(63.0% 0.0052 134.8)",
+          "oklch(76.0% 0.0046 134.8)",
+          "oklch(87.0% 0.0037 134.8)",
+          "oklch(96.0% 0.0016 134.8)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline Mist",
+        "canonical": "oklch(91.8% 0.0086 128.6)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0048 128.6)",
+          "oklch(26.0% 0.0090 128.6)",
+          "oklch(38.0% 0.0100 128.6)",
+          "oklch(50.0% 0.0104 128.6)",
+          "oklch(63.0% 0.0100 128.6)",
+          "oklch(76.0% 0.0088 128.6)",
+          "oklch(87.0% 0.0071 128.6)",
+          "oklch(96.0% 0.0030 128.6)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Control Hairline",
+        "canonical": "oklch(86.0% 0.0139 134.9)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0076 134.9)",
+          "oklch(26.0% 0.0144 134.9)",
+          "oklch(38.0% 0.0161 134.9)",
+          "oklch(50.0% 0.0166 134.9)",
+          "oklch(63.0% 0.0160 134.9)",
+          "oklch(76.0% 0.0141 134.9)",
+          "oklch(87.0% 0.0114 134.9)",
+          "oklch(96.0% 0.0049 134.9)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep Graphite",
+        "canonical": "oklch(21.6% 0.0095 159.2)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0052 159.2)",
+          "oklch(26.0% 0.0099 159.2)",
+          "oklch(38.0% 0.0110 159.2)",
+          "oklch(50.0% 0.0114 159.2)",
+          "oklch(63.0% 0.0110 159.2)",
+          "oklch(76.0% 0.0096 159.2)",
+          "oklch(87.0% 0.0078 159.2)",
+          "oklch(96.0% 0.0033 159.2)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Slate Graphite",
+        "canonical": "oklch(42.0% 0.0171 161.8)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0094 161.8)",
+          "oklch(26.0% 0.0179 161.8)",
+          "oklch(38.0% 0.0199 161.8)",
+          "oklch(50.0% 0.0206 161.8)",
+          "oklch(63.0% 0.0198 161.8)",
+          "oklch(76.0% 0.0174 161.8)",
+          "oklch(87.0% 0.0141 161.8)",
+          "oklch(96.0% 0.0060 161.8)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Mineral",
+        "canonical": "oklch(51.2% 0.0182 160.1)",
+        "tonalRamp": [
+          "oklch(16.0% 0.0100 160.1)",
+          "oklch(26.0% 0.0190 160.1)",
+          "oklch(38.0% 0.0212 160.1)",
+          "oklch(50.0% 0.0219 160.1)",
+          "oklch(63.0% 0.0210 160.1)",
+          "oklch(76.0% 0.0185 160.1)",
+          "oklch(87.0% 0.0151 160.1)",
+          "oklch(96.0% 0.0064 160.1)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles on /, /jobs, /import, /settings (24px desktop, 22px mobile; 26px on /login H1; 22px for dossier candidate name and overall score)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Reading sheet and dossier section headers across a 15.5px-17px semibold band."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Global base copy (14px) and dense dossier excerpts, conclusion reasons, and interview questions (13.5px)."
+      },
+      "ui": {
+        "displayName": "UI Control",
+        "purpose": "Action buttons, select triggers, form labels, table rows, desktop navigation links (13.5px), and funnel filter tabs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Status/risk/decision badges, evidence tags, filter counts, mobile navigation labels, and compact metadata (11.5px-12px)."
+      },
+      "mono": {
+        "displayName": "Evidence Mono",
+        "purpose": "Verifiable technical and document artifacts only: evidence IDs (EV-01), filenames, provider/model stamps, env variable names, URLs, and raw resume text."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "duration-control",
+        "value": "150ms",
+        "purpose": "Standard color and border transition duration for buttons, inputs, selects, navigation items, tabs, and queue rows."
+      },
+      {
+        "name": "duration-highlight",
+        "value": "200ms",
+        "purpose": "Evidence row jump flash transition when clicking an AI citation chip."
+      },
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Default transition timing curve across interactive controls."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Global prefers-reduced-motion clamp applied to all animations and transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action CTA (导入简历, 保存终审, 一键进入演示工作台) using Deep Forest Teal fill and hairline-free flat elevation.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 12v6\"/><path d=\"m15 15-3-3-3 3\"/></svg><span>导入简历</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid transparent; background: var(--hm-brand, #0F5A4A); color: #FFFFFF; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 13px; font-weight: 500; line-height: 1.45; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-primary:hover { background: #0B4639; } .ds-btn-primary:active { background: #08382E; } .ds-btn-primary:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-btn-primary:disabled { background: #EEF0EC; color: #5E6A63; border-color: #CDD3CA; cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Hairline-bordered Pure White action button for non-destructive workspace tasks (导出 CSV, 执行 AI 复核, 测试连通性).",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/></svg><span>导出 CSV</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid #CDD3CA; background: #FFFFFF; color: var(--hm-ink, #161B18); font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 13px; font-weight: 500; line-height: 1.45; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-secondary:hover { background: #F3F5F2; } .ds-btn-secondary:active { background: #EEF0EC; } .ds-btn-secondary:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-btn-secondary:disabled { background: #F3F5F2; color: #5E6A63; border-color: var(--hm-line, #E2E5DF); cursor: not-allowed; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Low-emphasis inline tool button for rescore, copy questions, sample autofill, and cancel actions inside reading sheets.",
+      "html": "<button type=\"button\" class=\"ds-btn-ghost\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/></svg><span>按当前岗位规则重算</span></button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 10px; border-radius: 8px; border: 1px solid transparent; background: transparent; color: #45504A; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 12.5px; font-weight: 500; line-height: 1.4; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-ghost:hover { background: #EEF0EC; color: var(--hm-ink, #161B18); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-btn-ghost:disabled { color: #5E6A63; background: transparent; cursor: not-allowed; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Inline destructive confirmation button using the Crimson Reject triad, revealed only after explicit confirmation intent.",
+      "html": "<button type=\"button\" class=\"ds-btn-danger\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 6h18\"/><path d=\"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6\"/><path d=\"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2\"/></svg><span>确认删除</span></button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 12px; border-radius: 8px; border: 1px solid #F2BDBD; background: #FDECEC; color: #A12525; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 12.5px; font-weight: 500; line-height: 1.4; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-danger:hover { background: #F9DBDB; } .ds-btn-danger:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-btn-danger:disabled { opacity: 0.6; cursor: not-allowed; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "Flat Pure White text input with Control Hairline border, Deep Forest Teal caret, and darkened hairline hover state.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-job-title\" class=\"ds-field-label\">岗位名称</label><input id=\"ds-job-title\" type=\"text\" class=\"ds-input\" placeholder=\"例如：AI 产品经理实习生\" value=\"AI 产品经理实习生\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 4px; max-width: 320px; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; } .ds-field-label { font-size: 13px; font-weight: 500; color: var(--hm-ink, #161B18); } .ds-input { width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #CDD3CA; background: #FFFFFF; color: var(--hm-ink, #161B18); caret-color: var(--hm-brand, #0F5A4A); font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 13.5px; line-height: 1.45; transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-input::placeholder { color: #5E6A63; } .ds-input:hover { border-color: #AEB6AB; } .ds-input:focus-visible { border-color: var(--hm-brand, #0F5A4A); outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; }"
+    },
+    {
+      "name": "Navigation Rail",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "216px Slate Mist desktop navigation rail pairing the Deep Forest Teal monogram mark with 1.5px-stroke route links.",
+      "html": "<aside class=\"ds-nav-rail\" aria-label=\"主导航\"><div class=\"ds-nav-brand\"><span class=\"ds-nav-mark\" aria-hidden=\"true\">HM</span><div><div class=\"ds-nav-title\">HireMate</div><div class=\"ds-nav-sub\">规则驱动招聘初筛</div></div></div><nav class=\"ds-nav-list\"><a href=\"#workbench\" class=\"ds-nav-item ds-nav-item-active\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"m9 14 2 2 4-4\"/></svg><span>初筛工作台</span></a><a href=\"#jobs\" class=\"ds-nav-item\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 12h.01\"/><path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/><path d=\"M22 13a18.15 18.15 0 0 1-20 0\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/></svg><span>岗位与规则</span></a></nav></aside>",
+      "css": ".ds-nav-rail { width: 216px; padding: 16px 12px; background: #EEF0EC; border-right: 1px solid var(--hm-line, #E2E5DF); font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; } .ds-nav-brand { display: flex; align-items: center; gap: 10px; padding: 0 10px; margin-bottom: 24px; } .ds-nav-mark { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 8px; background: var(--hm-brand, #0F5A4A); color: #FFFFFF; font-size: 13px; font-weight: 600; letter-spacing: -0.02em; } .ds-nav-title { font-size: 15px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: var(--hm-ink, #161B18); } .ds-nav-sub { font-size: 11.5px; line-height: 1.2; color: #5E6A63; } .ds-nav-list { display: flex; flex-direction: column; gap: 4px; } .ds-nav-item { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; border: 1px solid transparent; text-decoration: none; font-size: 13.5px; font-weight: 500; color: #45504A; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-nav-item:hover { background: #F3F5F2; color: var(--hm-ink, #161B18); } .ds-nav-item:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-nav-item-active, .ds-nav-item-active:hover { background: #E6F2EE; border-color: #B8D9CE; color: var(--hm-brand, #0F5A4A); }"
+    },
+    {
+      "name": "Semantic Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-pass",
+      "description": "Four high-contrast semantic badge triads (pass, review, reject, info) plus pending neutral badge for evaluation verdicts and evidence backing.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-badge ds-badge-pass\">推荐进入下一轮</span><span class=\"ds-badge ds-badge-review\">建议人工复核</span><span class=\"ds-badge ds-badge-reject\">暂不推荐</span><span class=\"ds-badge ds-badge-info\">证据充分</span><span class=\"ds-badge ds-badge-pending\">待终审</span></div>",
+      "css": ".ds-badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; } .ds-badge { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 4px; border: 1px solid transparent; font-size: 12px; font-weight: 500; line-height: 1.25; white-space: nowrap; } .ds-badge-pass { background: #E5F5EE; border-color: #B7E2CE; color: #0D6846; } .ds-badge-review { background: #FEF3DF; border-color: #F0D098; color: #8A4F06; } .ds-badge-reject { background: #FDECEC; border-color: #F2BDBD; color: #A12525; } .ds-badge-info { background: #EAF2FA; border-color: #C2D8EE; color: #23496D; } .ds-badge-pending { background: #F3F5F2; border-color: var(--hm-line, #E2E5DF); color: #5E6A63; }"
+    },
+    {
+      "name": "Reading Sheet",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "Flat Pure White hairline-bordered container (.hm-sheet) separating dossier sections with 1px horizontal dividers and recessed Soft Alabaster bands.",
+      "html": "<article class=\"ds-sheet\"><div class=\"ds-sheet-head\"><span class=\"ds-sheet-title\">简历原文证据摘录</span><span class=\"ds-sheet-meta\">共 4 条可核验片段</span></div><div class=\"ds-sheet-band\"><div class=\"ds-ev-meta\"><span class=\"ds-ev-id\">EV-01</span><span class=\"ds-ev-source\">实习经历</span><span class=\"ds-ev-tag\">核心匹配</span></div><p class=\"ds-ev-text\">负责企业知识库问答的需求分析与 PRD 撰写，推动 RAG 检索优化上线，问答准确率提升 14%。</p></div></article>",
+      "css": ".ds-sheet { max-width: 520px; border-radius: 12px; border: 1px solid var(--hm-line, #E2E5DF); background: #FFFFFF; overflow: hidden; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; } .ds-sheet-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 16px 20px; border-bottom: 1px solid var(--hm-line, #E2E5DF); } .ds-sheet-title { font-size: 15.5px; font-weight: 600; color: var(--hm-ink, #161B18); } .ds-sheet-meta { font-size: 12px; color: #5E6A63; font-variant-numeric: tabular-nums; } .ds-sheet-band { padding: 14px 20px; background: #F3F5F2; } .ds-ev-meta { display: flex; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 4px; } .ds-ev-id { font-family: \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 500; color: var(--hm-brand, #0F5A4A); } .ds-ev-source { padding: 2px 6px; border-radius: 4px; background: #EEF0EC; color: #45504A; } .ds-ev-tag { color: #5E6A63; } .ds-ev-text { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--hm-ink, #161B18); }"
+    },
+    {
+      "name": "Segmented Score Ticks",
+      "kind": "custom",
+      "refersTo": "score-tick",
+      "description": "Signature 5-segment semantic score indicator (ScoreTicks) paired with tabular 1-5 fractions across candidate queues and score ledgers.",
+      "html": "<div class=\"ds-ticks-stack\"><div class=\"ds-ticks-row\"><span class=\"ds-ticks-label\">综合推荐度</span><div class=\"ds-ticks\" role=\"img\" aria-label=\"评分 4 / 5\"><span class=\"ds-tick ds-tick-pass\"></span><span class=\"ds-tick ds-tick-pass\"></span><span class=\"ds-tick ds-tick-pass\"></span><span class=\"ds-tick ds-tick-pass\"></span><span class=\"ds-tick\"></span></div><span class=\"ds-ticks-num\">4/5</span></div><div class=\"ds-ticks-row\"><span class=\"ds-ticks-label\">相关经历匹配度</span><div class=\"ds-ticks\" role=\"img\" aria-label=\"评分 3 / 5\"><span class=\"ds-tick ds-tick-review\"></span><span class=\"ds-tick ds-tick-review\"></span><span class=\"ds-tick ds-tick-review\"></span><span class=\"ds-tick\"></span><span class=\"ds-tick\"></span></div><span class=\"ds-ticks-num\">3/5</span></div><div class=\"ds-ticks-row\"><span class=\"ds-ticks-label\">技能匹配度</span><div class=\"ds-ticks\" role=\"img\" aria-label=\"评分 2 / 5\"><span class=\"ds-tick ds-tick-reject\"></span><span class=\"ds-tick ds-tick-reject\"></span><span class=\"ds-tick\"></span><span class=\"ds-tick\"></span><span class=\"ds-tick\"></span></div><span class=\"ds-ticks-num\">2/5</span></div></div>",
+      "css": ".ds-ticks-stack { display: flex; flex-direction: column; gap: 10px; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; } .ds-ticks-row { display: flex; align-items: center; gap: 12px; } .ds-ticks-label { width: 112px; font-size: 13px; font-weight: 500; color: var(--hm-ink, #161B18); } .ds-ticks { display: inline-flex; align-items: center; gap: 4px; } .ds-tick { width: 20px; height: 8px; border-radius: 2px; background: var(--hm-line, #E2E5DF); } .ds-tick-pass { background: #0D6846; } .ds-tick-review { background: #8A4F06; } .ds-tick-reject { background: #A12525; } .ds-ticks-num { font-size: 13.5px; font-weight: 600; color: var(--hm-ink, #161B18); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Sticky Human Decision Strip",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "Pinned frosted hairline strip inside the candidate dossier combining semantic advance/hold/reject toggles, note input, and primary save button.",
+      "html": "<div class=\"ds-decision-bar\"><div class=\"ds-decision-top\"><div class=\"ds-decision-group\" role=\"group\" aria-label=\"人工终审结论\"><span class=\"ds-decision-heading\">人工终审</span><button type=\"button\" class=\"ds-decision-opt ds-decision-opt-pass\">推进面试</button><button type=\"button\" class=\"ds-decision-opt\">暂缓观察</button><button type=\"button\" class=\"ds-decision-opt\">确认淘汰</button></div><span class=\"ds-decision-stamp\">上次终审：HR · 12-14 09:40</span></div><div class=\"ds-decision-bottom\"><input type=\"text\" class=\"ds-decision-input\" placeholder=\"录入面试官/HR 终审备注…\" value=\"核心 RAG 落地经验扎实，建议一面深挖指标口径\" /><button type=\"button\" class=\"ds-decision-save\">保存终审</button></div></div>",
+      "css": ".ds-decision-bar { max-width: 620px; padding: 12px 20px; background: rgba(243, 245, 242, 0.95); backdrop-filter: blur(4px); border-top: 1px solid var(--hm-line, #E2E5DF); border-bottom: 1px solid var(--hm-line, #E2E5DF); font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; display: flex; flex-direction: column; gap: 8px; } .ds-decision-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; } .ds-decision-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; } .ds-decision-heading { font-size: 12.5px; font-weight: 500; color: #45504A; margin-right: 4px; } .ds-decision-opt { padding: 4px 10px; border-radius: 8px; border: 1px solid #CDD3CA; background: #FFFFFF; color: #45504A; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 12.5px; font-weight: 500; cursor: pointer; transition: background-color 150ms, color 150ms, border-color 150ms; } .ds-decision-opt:hover { color: var(--hm-ink, #161B18); } .ds-decision-opt:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-decision-opt-pass { background: #E5F5EE; border-color: #B7E2CE; color: #0D6846; font-weight: 600; } .ds-decision-stamp { font-size: 11.5px; color: #5E6A63; font-variant-numeric: tabular-nums; } .ds-decision-bottom { display: flex; gap: 8px; } .ds-decision-input { flex: 1; padding: 6px 12px; border-radius: 8px; border: 1px solid #CDD3CA; background: #FFFFFF; color: var(--hm-ink, #161B18); font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 13px; } .ds-decision-input:hover { border-color: #AEB6AB; } .ds-decision-input:focus-visible { border-color: var(--hm-brand, #0F5A4A); outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; } .ds-decision-save { padding: 6px 14px; border-radius: 8px; border: 1px solid transparent; background: var(--hm-brand, #0F5A4A); color: #FFFFFF; font-family: \"Source Sans 3\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei UI\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; transition: background-color 150ms; } .ds-decision-save:hover { background: #0B4639; } .ds-decision-save:focus-visible { outline: 2px solid var(--hm-brand, #0F5A4A); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Daylight Decision Ledger",
+    "overview": "HireMate is a daytime desktop Operate workbench engineered for prolonged resume triage and auditable hiring judgment. Every surface behaves like a crisp printed dossier sheet resting on a cool mineral-tinted desk: pure white reading sheets framed by `1px` hairlines, quiet slate-mist navigation chrome, and deep graphite typography that holds clarity across hours of side-by-side candidate review. Information density stays intentionally high so five-dimension rule scores, verbatim resume evidence, risk checks, optional read-only AI guidance, and human final verdicts live together without tab-hunting or modal interruptions.\n\nColor and geometry remain strictly subservient to decision trust. A single Deep Forest Teal accent signals interactive authority and active selection, while four high-contrast semantic palettes (spruce pass, ochre review, crimson reject, slate-navy info) belong exclusively to evaluation verdicts, risk grades, score ticks, and runtime readiness. The system explicitly refuses marketing hero bloat, card-grid dashboard fluff, nested sub-cards inside reading sheets, decorative drop shadows, and emoji/glyph icons.",
+    "keyCharacteristics": [
+      "Daylight mineral-tinted neutral ladder (`#F7F8F6` ground, `#EEF0EC` rail, `#FFFFFF` sheets, `#F3F5F2` recessed bands) built for bright office screens.",
+      "Single Deep Forest Teal (`#0F5A4A`) interactive accent paired with WCAG AA-compliant semantic verdict triads (ink, wash, hairline border).",
+      "Flat, zero-shadow architecture where `1px` hairlines and recessed tonal bands separate dossier sections without nested boxes.",
+      "Self-hosted `Source Sans 3` + native CJK sans and `JetBrains Mono` typography with universal `tabular-nums` across every score, count, weight, and timestamp.",
+      "Crisp `1.5px`-stroke vector icons (`lucide-react`) and segmented 5-tick semantic score bars replacing freeform gauges or emoji."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Deep Forest Teal (`#0F5A4A`) is the sole interactive brand accent across the application. Semantic greens, ambers, reds, and slate-blues are strictly confined to evaluation conclusions, risk indicators, score ticks, and system diagnostics—never applied as decorative chrome or general callouts.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three-Part Badge Triad Rule",
+        "body": "Every semantic status surface pairs its matching wash, `1px` hairline border, and high-contrast ink token (`*-bg` + `*-border` + `*-ink`, each exceeding `5.9:1` contrast) so status chips remain crisp on both `#FFFFFF` sheets and `#F3F5F2` recessed bands.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Metrics Rule",
+        "body": "Every numeric score (`4/5`), funnel count, candidate total, dimension weight percentage, file size, timestamp (`MM-DD HH:mm`), and latency figure applies `font-variant-numeric: tabular-nums` so numbers align vertically across queues and matrices without horizontal jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Evidence-First Mono Rule",
+        "body": "`JetBrains Mono` is reserved exclusively for verifiable machine or document artifacts—evidence IDs, filenames, model slugs, environment keys, endpoints, and raw resume text—never for decorative labels or section kickers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Surfaces carry zero drop shadows in any state. Separation is achieved through tonal contrast between canvas, rail, paper, and subtle bands plus `1px` solid hairlines; subtle `4px` backdrop blur is permitted solely on sticky translucent chrome bars.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Ledger Divider Rule",
+        "body": "Inside a Pure White reading sheet, sections stack with `1px` full-bleed horizontal dividers (`#E2E5DF`) and occasional recessed Soft Alabaster bands (`#F3F5F2`), never nested bordered cards inside cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do rest Pure White reading sheets (`#FFFFFF`, `1px solid #E2E5DF`, `12px` radius) directly on the Mineral Alabaster ground (`#F7F8F6`) and separate internal sections with `1px` horizontal dividers or Soft Alabaster bands (`#F3F5F2`).",
+      "Do enforce the One Accent Rule by reserving Deep Forest Teal (`#0F5A4A`) for interactive authority and pairing every evaluation status with its full WCAG AA semantic triad (`*-bg`, `*-border`, `*-ink`).",
+      "Do apply `font-variant-numeric: tabular-nums` to every score, count, percentage, timestamp, and file size, and pair every 1–5 score readout with `ScoreTicks` where space allows.",
+      "Do use `lucide-react` icons at `strokeWidth={1.5}` (`14px` or `16px` in controls, `24px` in empty upload zones) and reserve `JetBrains Mono` strictly for verifiable IDs, filenames, technical endpoints, and raw resume transcripts.",
+      "Do preserve keyboard accessibility with visible Deep Forest Teal (`#0F5A4A`) focus outlines (`2px` outline, `2px` offset) and honor `prefers-reduced-motion: reduce`.",
+      "Do keep candidate triage, rule editing, and destructive delete confirmations inline inside split workspaces rather than opening modal overlays."
+    ],
+    "donts": [
+      "Don't nest bordered cards inside `.hm-sheet` containers; replace sub-cards with `1px` `#E2E5DF` row dividers or full-bleed `#F3F5F2` recessed bands.",
+      "Don't add drop shadows (`box-shadow`) to sheets, buttons, inputs, or hover states; rely on tonal planes, `1px` hairlines, and `4px` frosted blur strictly on pinned sticky bars.",
+      "Don't introduce marketing hero sections, oversized display headlines, uppercase eyebrow kickers, or emoji/Unicode glyph icons into workspace screens.",
+      "Don't mix decorative brand colors into verdict badges or allow AI review UI to visually override or mutate the five-dimension rule score matrix.",
+      "Don't use non-tabular proportional numerals in candidate queues, score tables, or job summary counts."
+    ]
+  }
+}

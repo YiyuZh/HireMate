@@ -1,61 +1,8 @@
 services:
-  mysql:
-    image: mysql:8.4
-    container_name: hiremate-mysql
-    restart: unless-stopped
-    environment:
-      MYSQL_DATABASE: ${HIREMATE_MYSQL_DATABASE:-hiremate}
-      MYSQL_USER: ${HIREMATE_MYSQL_USER:-hiremate}
-      MYSQL_PASSWORD: ${HIREMATE_MYSQL_PASSWORD:-hiremate_pwd}
-      MYSQL_ROOT_PASSWORD: ${HIREMATE_MYSQL_ROOT_PASSWORD:-hiremate_root_pwd}
-    command:
-      - --character-set-server=utf8mb4
-      - --collation-server=utf8mb4_unicode_ci
-    volumes:
-      - hiremate_mysql_data:/var/lib/mysql
-    healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p${HIREMATE_MYSQL_ROOT_PASSWORD:-hiremate_root_pwd}"]
-      interval: 10s
-      timeout: 5s
-      retries: 12
-
-  hiremate-legacy:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      target: legacy
-      args:
-        APT_MIRROR_HOST: ${APT_MIRROR_HOST:-mirrors.tuna.tsinghua.edu.cn}
-        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.tuna.tsinghua.edu.cn/simple}
-        PIP_EXTRA_INDEX_URL: ${PIP_EXTRA_INDEX_URL:-}
-        PIP_TRUSTED_HOST: ${PIP_TRUSTED_HOST:-pypi.tuna.tsinghua.edu.cn}
-    container_name: hiremate-legacy
-    restart: unless-stopped
-    volumes:
-      - hiremate_data:/app/data
-    expose:
-      - "8501"
-    environment:
-      HIREMATE_DB_BACKEND: mysql
-      HIREMATE_MYSQL_HOST: mysql
-      HIREMATE_MYSQL_PORT: 3306
-      HIREMATE_MYSQL_USER: ${HIREMATE_MYSQL_USER:-hiremate}
-      HIREMATE_MYSQL_PASSWORD: ${HIREMATE_MYSQL_PASSWORD:-hiremate_pwd}
-      HIREMATE_MYSQL_DATABASE: ${HIREMATE_MYSQL_DATABASE:-hiremate}
-      HIREMATE_MYSQL_CHARSET: utf8mb4
-      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
-      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
-      MODEL_NAME: ${MODEL_NAME:-gpt-4o-mini}
-      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
-    depends_on:
-      mysql:
-        condition: service_healthy
-
   hiremate-api:
     build:
       context: .
-      dockerfile: Dockerfile
-      target: api
+      dockerfile: backend/Dockerfile
       args:
         APT_MIRROR_HOST: ${APT_MIRROR_HOST:-mirrors.tuna.tsinghua.edu.cn}
         PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.tuna.tsinghua.edu.cn/simple}
@@ -68,23 +15,24 @@ services:
     expose:
       - "8000"
     environment:
-      HIREMATE_DB_BACKEND: mysql
-      HIREMATE_MYSQL_HOST: mysql
-      HIREMATE_MYSQL_PORT: 3306
-      HIREMATE_MYSQL_USER: ${HIREMATE_MYSQL_USER:-hiremate}
-      HIREMATE_MYSQL_PASSWORD: ${HIREMATE_MYSQL_PASSWORD:-hiremate_pwd}
-      HIREMATE_MYSQL_DATABASE: ${HIREMATE_MYSQL_DATABASE:-hiremate}
-      HIREMATE_MYSQL_CHARSET: utf8mb4
+      HIREMATE_DB_PATH: /app/data/hiremate_v2.db
+      HIREMATE_JWT_SECRET: ${HIREMATE_JWT_SECRET:-}
+      HIREMATE_SECURE_COOKIES: ${HIREMATE_SECURE_COOKIES:-1}
+      HIREMATE_DEMO_ENABLED: ${HIREMATE_DEMO_ENABLED:-1}
+      HIREMATE_ALLOW_REGISTRATION: ${HIREMATE_ALLOW_REGISTRATION:-1}
+      HIREMATE_ADMIN_USERNAME: ${HIREMATE_ADMIN_USERNAME:-}
+      HIREMATE_ADMIN_PASSWORD: ${HIREMATE_ADMIN_PASSWORD:-}
+      HIREMATE_DEV_ORIGINS: ${HIREMATE_DEV_ORIGINS:-http://127.0.0.1:5173,http://localhost:5173}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
-      MODEL_NAME: ${MODEL_NAME:-gpt-4o-mini}
       DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
-      HIREMATE_JWT_SECRET: ${HIREMATE_JWT_SECRET:-change-this-secret}
-      HIREMATE_SECURE_COOKIES: ${HIREMATE_SECURE_COOKIES:-1}
-      HIREMATE_DEV_ORIGINS: ${HIREMATE_DEV_ORIGINS:-http://127.0.0.1:5173,http://localhost:5173}
-    depends_on:
-      mysql:
-        condition: service_healthy
+      HIREMATE_LLM_API_KEY: ${HIREMATE_LLM_API_KEY:-}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys, urllib.request; sys.exit(0) if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).getcode() == 200 else sys.exit(1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
 
   hiremate-web:
     build:
@@ -166,8 +114,6 @@ services:
 volumes:
   hiremate_data:
     name: ${HIREMATE_DATA_VOLUME_NAME:-hiremate_hiremate_data}
-  hiremate_mysql_data:
-    name: ${HIREMATE_MYSQL_VOLUME_NAME:-hiremate_hiremate_mysql_data}
   caddy_data:
     name: ${HIREMATE_CADDY_DATA_VOLUME_NAME:-hiremate_caddy_data}
   caddy_config:
